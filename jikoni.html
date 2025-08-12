@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jikoni - Groceries & Prepared Foods | Mbuzi Dotcom</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" href="assets/images/logo.png">
+</head>
+<body>
+    <!-- Header -->
+ <header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="assets/images/logo.png" alt="Mbuzi Dotcom Logo">
+            <span>Mbuzi Dotcom</span>
+        </a>
+        
+        <div class="header-phone">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+254743830389">0743 830 389</a>
+        </div>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="mbuzi.html">Mbuzi</a></li>
+                <li><a href="asali.html">Asali</a></li>
+                <li><a href="jikoni.html">Jikoni</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+    <!-- Jikoni Hero Section -->
+<section class="page-hero jikoni-hero">
+    <div class="container">
+        <div class="hero-content fade-in">
+            <h1>Fresh Groceries & Prepared Foods</h1>
+            <p>Quality ingredients and convenient meal solutions for your kitchen</p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Jikoni Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Grocery Selection</h2>
+                <p>Fresh produce and pantry essentials</p>
+            </div>
+            <div class="product-grid">
+                <!-- Fresh Vegetables -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/groceries/veggies.jpeg" alt="Fresh Vegetables">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fresh Vegetables</h3>
+                        <p>Seasonal vegetables sourced from local farms.</p>
+                        <div class="product-price">From KES 50</div>
+                        <button class="btn primary" onclick="orderProduct('Fresh Vegetables', 50)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Fresh Fruits -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/groceries/fruits.jpg" alt="Fresh Fruits">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fresh Fruits</h3>
+                        <p>Variety of seasonal fruits, perfect for snacks or desserts.</p>
+                        <div class="product-price">From KES 80</div>
+                        <button class="btn primary" onclick="orderProduct('Fresh Fruits', 80)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Herbs & Spices -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/groceries/spices.jpeg" alt="Herbs & Spices">
+                    </div>
+                    <div class="product-info">
+                        <h3>Herbs & Spices</h3>
+                        <p>Fresh and dried herbs and spices for all your cooking needs.</p>
+                        <div class="product-price">From KES 100</div>
+                        <button class="btn primary" onclick="orderProduct('Herbs & Spices', 100)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Dairy Products -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/groceries/dairy.jpeg" alt="Dairy Products">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dairy Products</h3>
+                        <p>Milk, yogurt, cheese and other dairy products.</p>
+                        <div class="product-price">From KES 120</div>
+                        <button class="btn primary" onclick="orderProduct('Dairy Products', 120)">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prepared Foods Section -->
+    <section class="prepared-foods">
+        <div class="container">
+            <div class="section-header">
+                <h2>Prepared Food Services</h2>
+                <p>Let us handle the prep work for you</p>
+            </div>
+            <div class="service-grid">
+                <!-- Chopped Vegetables -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/images/products/groceries/chopped.jpeg" alt="Chopped Vegetables">
+                    </div>
+                    <div class="service-info">
+                        <h3>Chopped Vegetables</h3>
+                        <p>We'll wash and chop your vegetables to your preferred size and style.</p>
+                        <div class="service-price">+KES 100 per kg</div>
+                        <button class="btn primary" onclick="orderService('Chopped Vegetables', 100)">Add Service</button>
+                    </div>
+                </div>
+                
+                <!-- Guacamole Prep -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/images/products/groceries/guacamole.jpeg" alt="Guacamole Prep">
+                    </div>
+                    <div class="service-info">
+                        <h3>Guacamole Prep</h3>
+                        <p>Freshly made guacamole with your choice of ingredients.</p>
+                        <div class="service-price">+KES 200 per serving</div>
+                        <button class="btn primary" onclick="orderService('Guacamole Prep', 200)">Add Service</button>
+                    </div>
+                </div>
+                
+                <!-- Fruit Salad -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/images/products/groceries/salad.jpeg" alt="Fruit Salad">
+                    </div>
+                    <div class="service-info">
+                        <h3>Fruit Salad</h3>
+                        <p>Custom fruit salad mix prepared to your preferences.</p>
+                        <div class="service-price">+KES 150 per serving</div>
+                        <button class="btn primary" onclick="orderService('Fruit Salad', 150)">Add Service</button>
+                    </div>
+                </div>
+                
+                <!-- Marinated Meat -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/images/products/groceries/marinated.jpeg" alt="Marinated Meat">
+                    </div>
+                    <div class="service-info">
+                        <h3>Marinated Meat</h3>
+                        <p>Meat marinated with your choice of spices and herbs.</p>
+                        <div class="service-price">+KES 250 per kg</div>
+                        <button class="btn primary" onclick="orderService('Marinated Meat', 250)">Add Service</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+  <footer class="footer">
+    <!-- Main Footer Content -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Mbuzi Dotcom</h3>
+                    <p>Your trusted source for fresh goat meat, honey, and groceries in Utawala.</p>
+                    <p><i class="fas fa-clock"></i> Open daily. Delivery outside Utawala can be arranged with prior notice.</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/254743830389" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="mbuzi.html"><i class="fas fa-chevron-right"></i> Mbuzi</a></li>
+                        <li><a href="asali.html"><i class="fas fa-chevron-right"></i> Asali</a></li>
+                        <li><a href="jikoni.html"><i class="fas fa-chevron-right"></i> Jikoni</a></li>
+                        <li><a href="recipes.html"><i class="fas fa-chevron-right"></i> Recipes</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contact-info">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> 0743 830 389</li>
+                        <li><i class="fas fa-envelope"></i> info@mbuzidotcom.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i>Kwa Chief, Utawala- Nairobi, Kenya</li>
+                        <li><i class="fas fa-truck"></i> Delivery within Utawala</li>
+                    </ul>
+                    <a href="contact.html" class="btn contact-btn">
+                        <i class="fas fa-paper-plane"></i> Contact for Special Arrangements
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright Section -->
+    <div class="footer-copyright">
+        <div class="container">
+            <div class="copyright-content">
+                <p>&copy; 2025 Mbuzi Dotcom. All rights reserved.</p>
+                <p class="developer-credit">Made by <a href="https://saintcom.co.ke" target="_blank">SAINTCOM SOLUTIONS</a></p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        function orderProduct(productName, price) {
+            localStorage.setItem('selectedProduct', productName);
+            localStorage.setItem('selectedPrice', price);
+            window.location.href = 'order.html';
+        }
+        
+        function orderService(serviceName, price) {
+            localStorage.setItem('selectedProduct', serviceName);
+            localStorage.setItem('selectedPrice', price);
+            window.location.href = 'order.html';
+        }
+    </script>
+</body>
+</html>

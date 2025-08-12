@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mbuzi - Fresh Goat Meat | Mbuzi Dotcom</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" href="assets/images/logo.png">
+</head>
+<body>
+    <!-- Header -->
+  <header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="assets/images/logo.png" alt="Mbuzi Dotcom Logo">
+            <span>Mbuzi Dotcom</span>
+        </a>
+        
+        <div class="header-phone">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+254743830389">0743 830 389</a>
+        </div>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="mbuzi.html">Mbuzi</a></li>
+                <li><a href="asali.html">Asali</a></li>
+                <li><a href="jikoni.html">Jikoni</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+    <!-- Mbuzi Hero Section -->
+    <section class="page-hero mbuzi-hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Premium Goat Meat</h1>
+                <p>Fresh cuts, hygienically processed and delivered to your doorstep</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Mbuzi Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Goat Meat Cuts</h2>
+                <p>Select your preferred cut and place your order</p>
+            </div>
+            <div class="product-grid">
+
+                <!-- Nyama -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="assets/images/products/goat/nyama.jpeg" alt="Nyama">
+    </div>
+    <div class="product-info">
+        <h3>Nyama</h3>
+        <p>Fresh goat meat, perfect for a variety of dishes.</p>
+        <div class="product-price">KES 800 per kg</div>
+        <button class="btn primary" onclick="orderProduct('Nyama', 800)">Order Now</button>
+    </div>
+</div>
+
+<!-- Kidney -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="assets/images/products/goat/kidney.jpeg" alt="Kidney">
+    </div>
+    <div class="product-info">
+        <h3>Kidney</h3>
+        <p>Delicious goat kidneys, rich in flavor and nutrients.</p>
+        <div class="product-price">KES 900 per kg</div>
+        <button class="btn primary" onclick="orderProduct('Kidney', 900)">Order Now</button>
+    </div>
+</div>
+
+<!-- Liver -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="assets/images/products/goat/liver.jpeg" alt="Liver">
+    </div>
+    <div class="product-info">
+        <h3>Liver</h3>
+        <p>Fresh goat liver, ideal for frying or stewing.</p>
+        <div class="product-price">KES 1000 per kg</div>
+        <button class="btn primary" onclick="orderProduct('Liver', 1000)">Order Now</button>
+    </div>
+</div>
+
+
+                  <!-- Ribs -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/goat-ribs.jpeg" alt="Goat Ribs">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ribs</h3>
+                        <p>Tender goat ribs, excellent for grilling or frying.</p>
+                        <div class="product-price">KES 700 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('Goat Ribs', 700)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Choma -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/minced-goat.jpeg" alt="Goat Meat for Roasting">
+                    </div>
+                    <div class="product-info">
+                        <h3>Minced Meat</h3>
+                        <p>Premium cuts selected specifically for roasting.</p>
+                        <div class="product-price">KES 1000 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('minced ', 1000)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Whole Goat -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/full-goat.jpeg" alt="Whole Goat">
+                    </div>
+                    <div class="product-info">
+                        <h3>Whole Goat</h3>
+                        <p>Complete goat with all parts, perfect for events.</p>
+                        <div class="product-price">KES 8,000</div>
+                        <button class="btn primary" onclick="orderProduct('Whole Goat', 8000)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Special Mix -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/soup-bones.jpeg" alt="Goat Meat Mix">
+                    </div>
+                    <div class="product-info">
+                        <h3>Soup bones</h3>
+                        <p>Assorted mix of different cutsfor soup.</p>
+                        <div class="product-price">KES 400 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('Special Mix', 400)">Order Now</button>
+                    </div>
+                </div>
+                <!-- Kichwa -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/goat-head.jpeg" alt="Goat Head (Kichwa)">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kichwa (Head)</h3>
+                        <p>Whole goat head, perfect for making soup or mbuzi choma.</p>
+                        <div class="product-price">KES 800</div>
+                        <button class="btn primary" onclick="orderProduct('Kichwa (Head)', 800)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Matumbo -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/matumbo.jpg" alt="Goat Tripe (Matumbo)">
+                    </div>
+                    <div class="product-info">
+                        <h3>Matumbo (Tripe)</h3>
+                        <p>Cleaned goat tripe, ready for cooking your favorite matumbo dish.</p>
+                        <div class="product-price">KES 350 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('Matumbo (Tripe)', 350)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Miguu -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/goat-trotters.jpg" alt="Goat Legs (Miguu)">
+                    </div>
+                    <div class="product-info">
+                        <h3>Miguu (Legs)</h3>
+                        <p>Tender goat legs, great for roasting or stewing.</p>
+                        <div class="product-price">KES 450 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('Miguu (Legs)', 450)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Ngozi -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/goat/ngozi.jpeg" alt="Goat Skin (Ngozi)">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ngozi (Skin)</h3>
+                        <p>Goat skin, perfect for making soup or frying.</p>
+                        <div class="product-price">KES 300 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('Ngozi (Skin)', 300)">Order Now</button>
+                    </div>
+                </div>
+                
+              
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <footer class="footer">
+    <!-- Main Footer Content -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Mbuzi Dotcom</h3>
+                    <p>Your trusted source for fresh goat meat, honey, and groceries in Nairobi.</p>
+                    <p><i class="fas fa-clock"></i> Open daily. Delivery outside Nairobi can be arranged with prior notice.</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/254743830389" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="mbuzi.html"><i class="fas fa-chevron-right"></i> Mbuzi</a></li>
+                        <li><a href="asali.html"><i class="fas fa-chevron-right"></i> Asali</a></li>
+                        <li><a href="jikoni.html"><i class="fas fa-chevron-right"></i> Jikoni</a></li>
+                        <li><a href="recipes.html"><i class="fas fa-chevron-right"></i> Recipes</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contact-info">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> 0743 830 389</li>
+                        <li><i class="fas fa-envelope"></i> info@mbuzidotcom.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i>Kwa Chief, Utawala- Nairobi, Kenya</li>
+                        <li><i class="fas fa-truck"></i> Delivery within Nairobi</li>
+                    </ul>
+                    <a href="contact.html" class="btn contact-btn">
+                        <i class="fas fa-paper-plane"></i> Contact for Special Arrangements
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright Section -->
+    <div class="footer-copyright">
+        <div class="container">
+            <div class="copyright-content">
+                <p>&copy; 2024 Mbuzi Dotcom. All rights reserved.</p>
+                <p class="developer-credit">Made by <a href="https://saintcom.co.ke" target="_blank">SAINTCOM SOLUTIONS</a></p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        function orderProduct(productName, price) {
+            localStorage.setItem('selectedProduct', productName);
+            localStorage.setItem('selectedPrice', price);
+            window.location.href = 'order.html';
+        }
+    </script>
+    <!-- Floating Action Buttons -->
+<div class="floating-buttons">
+     <button class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/254743830389" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

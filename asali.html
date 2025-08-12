@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asali - Pure Honey | Mbuzi Dotcom</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" href="assets/images/logo.png">
+    <style>
+        .page-hero.asali-hero {
+            background: linear-gradient(rgba(33, 78, 52, 0.8), rgba(33, 78, 52, 0.8)), 
+                        url('assets/images/products/honey/honey-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #F9F6F2;
+        }
+        
+        .product-card .btn.primary {
+            background-color: #FFB347;
+            border-color: #FFB347;
+        }
+        
+        .product-card .btn.primary:hover {
+            background-color: #FFD700;
+            border-color: #FFD700;
+        }
+        
+        .product-price {
+            color: #FFB347;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+   <header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="assets/images/logo.png" alt="Mbuzi Dotcom Logo">
+            <span>Mbuzi Dotcom</span>
+        </a>
+        
+        <div class="header-phone">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+254743830389">0743 830 389</a>
+        </div>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="mbuzi.html">Mbuzi</a></li>
+                <li><a href="asali.html">Asali</a></li>
+                <li><a href="jikoni.html">Jikoni</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+
+    <!-- Asali Hero Section -->
+    <section class="page-hero asali-hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Pure Kenyan Honey</h1>
+                <p>100% natural, raw honey sourced directly from local beekeepers</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asali Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Honey Selection</h2>
+                <p>Choose from our variety of pure honey products</p>
+            </div>
+            <div class="product-grid">
+                <!-- Raw Honey 500ml -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/raw-500ml.jpeg" alt="Raw Honey 500ml">
+                    </div>
+                    <div class="product-info">
+                        <h3>Raw Honey (500ml)</h3>
+                        <p>Unprocessed, unfiltered honey with all natural enzymes intact.</p>
+                        <div class="product-price">KES 800</div>
+                        <button class="btn primary" onclick="orderProduct('Raw Honey (500ml)', 800)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Raw Honey 1L -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/raw-1l.png" alt="Raw Honey 1L">
+                    </div>
+                    <div class="product-info">
+                        <h3>Raw Honey (1L)</h3>
+                        <p>Pure raw honey in a larger size for regular consumers.</p>
+                        <div class="product-price">KES 1,500</div>
+                        <button class="btn primary" onclick="orderProduct('Raw Honey (1L)', 1500)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Comb Honey -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/comb.jpg" alt="Comb Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3>Comb Honey</h3>
+                        <p>Honey in its natural comb, perfect for chewing and extracting.</p>
+                        <div class="product-price">KES 1,200 per kg</div>
+                        <button class="btn primary" onclick="orderProduct('Comb Honey', 1200)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Infused Honey - Ginger -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/ginger.jpeg" alt="Ginger Infused Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ginger Infused Honey</h3>
+                        <p>Raw honey infused with fresh ginger for added health benefits.</p>
+                        <div class="product-price">KES 1,000 (500ml)</div>
+                        <button class="btn primary" onclick="orderProduct('Ginger Infused Honey', 1000)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Infused Honey - Lemon -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/lemon.jpeg" alt="Lemon Infused Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lemon Infused Honey</h3>
+                        <p>Raw honey with lemon essence, great for sore throats.</p>
+                        <div class="product-price">KES 1,000 (500ml)</div>
+                        <button class="btn primary" onclick="orderProduct('Lemon Infused Honey', 1000)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Infused Honey - Garlic -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/garlic.jpeg" alt="Garlic Infused Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3>Garlic Infused Honey</h3>
+                        <p>Powerful combination for immune boosting properties.</p>
+                        <div class="product-price">KES 1,200 (500ml)</div>
+                        <button class="btn primary" onclick="orderProduct('Garlic Infused Honey', 1200)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Honey Gift Pack -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/gift.jpeg" alt="Honey Gift Pack">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honey Gift Pack</h3>
+                        <p>Beautifully packaged assortment of our honey products.</p>
+                        <div class="product-price">KES 3,500</div>
+                        <button class="btn primary" onclick="orderProduct('Honey Gift Pack', 3500)">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Bulk Honey -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/images/products/honey/bulk.jpeg" alt="Bulk Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bulk Honey (5L)</h3>
+                        <p>Large quantity for restaurants, cafes, or resellers.</p>
+                        <div class="product-price">KES 6,500</div>
+                        <button class="btn primary" onclick="orderProduct('Bulk Honey (5L)', 6500)">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Honey Benefits Section -->
+   <section class="benefits">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Our Honey?</h2>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>100% Organic</h3>
+                <p>Sourced from pesticide-free areas with no additives or preservatives.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <h3>Locally Sourced</h3>
+                <p>Directly from Kenyan beekeepers, supporting local communities.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h3>Rich in Nutrients</h3>
+                <p>Packed with antioxidants, enzymes, vitamins, and minerals.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3>Quality Guaranteed</h3>
+                <p>Rigorously tested for purity and quality before packaging.</p>
+            </div>
+        </div>
+    </div>
+</section>
+    
+
+    <!-- Footer -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Mbuzi Dotcom</h3>
+                    <p>Your trusted source for fresh goat meat, honey, and groceries in Utawala.</p>
+                    <p><i class="fas fa-clock"></i> Open daily. Delivery outside Utawala can be arranged with prior notice.</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/254743830389" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="mbuzi.html"><i class="fas fa-chevron-right"></i> Mbuzi</a></li>
+                        <li><a href="asali.html"><i class="fas fa-chevron-right"></i> Asali</a></li>
+                        <li><a href="jikoni.html"><i class="fas fa-chevron-right"></i> Jikoni</a></li>
+                        <li><a href="recipes.html"><i class="fas fa-chevron-right"></i> Recipes</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contact-info">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> 0743 830 389</li>
+                        <li><i class="fas fa-envelope"></i> info@mbuzidotcom.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i>Kwa Chief, Utawala- Nairobi, Kenya</li>
+                        <li><i class="fas fa-truck"></i> Delivery within Utawala</li>
+                    </ul>
+                    <a href="contact.html" class="btn contact-btn">
+                        <i class="fas fa-paper-plane"></i> Contact for Special Arrangements
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+   <!-- Copyright Section -->
+    <div class="footer-copyright">
+        <div class="container">
+            <div class="copyright-content">
+                <p>&copy; 2024 Mbuzi Dotcom. All rights reserved.</p>
+                <p class="developer-credit">Made by <a href="https://saintkhalif.github.io/saintcom/" target="_blank">SAINTCOM SOLUTIONS</a></p>
+            </div>
+        </div>
+    </div>
+</footer>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        function orderProduct(productName, price) {
+            localStorage.setItem('selectedProduct', productName);
+            localStorage.setItem('selectedPrice', price);
+            window.location.href = 'order.html';
+        }
+    </script>
+</body>
+</html>
