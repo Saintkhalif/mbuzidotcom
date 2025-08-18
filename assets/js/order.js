@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // Build WhatsApp message
         const messageLines = [
             '🌟 *NEW ORDER* 🌟',
-            'From Mbuzi Dotcom Website',
+            'Hi! Id like to place an order',
             '',
             `*Item:* ${cleanItemName || 'Not specified'}`,
             `*Quantity:* ${order.quantity || '1'} ${order.unit || 'kg'}`,
@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', function() {
             encodeURIComponent(line)
         ).join('%0A');
         
-        const whatsappUrl = `https://wa.me/254706720933?text=${encodedMessage}`;
+        const whatsappUrl = `https://wa.me/254718636362?text=${encodedMessage}`;
 
         try {
             // Open WhatsApp in a new tab
